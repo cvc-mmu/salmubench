@@ -9,6 +9,7 @@ import open_clip
 from datasets import load_dataset
 from tqdm.auto import tqdm
 from huggingface_hub import hf_hub_download
+from dotenv import load_dotenv
 
 def load_open_clip_model_and_tools(model_repo_id: str, device: str):
     hub_id = f"hf-hub:{model_repo_id}"

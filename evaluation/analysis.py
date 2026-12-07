@@ -4,7 +4,6 @@ from pathlib import Path
 from typing import Dict, Any, Optional
 import traceback
 import numpy as np
-from salmubench.methods.unlearn_shuffled_captions import SCRIPT_DIR
 from scipy.stats import ks_2samp, ttest_rel, wilcoxon
 from statsmodels.stats.contingency_tables import mcnemar
 
