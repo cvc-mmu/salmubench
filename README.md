@@ -39,7 +39,14 @@ methods/
   unlearn_similarity_minimization.py
   unlearn_shuffled_captions.py
   unlearn_generic_captions.py
+  unlearn_finetuning.py
+  unlearn_descent_to_delete.py
+  unlearn_vlunlearn.py
+  unlearn_delete.py
+  unlearn_cliperase.py
 ```
+
+`unlearn_finetuning.py`, `unlearn_vlunlearn.py`, `unlearn_delete.py` and `unlearn_cliperase.py` use a retain set made of the `retain_synth` split and the official ~120K `retain_real` subset. The latter is read as webdataset shards (`.tar`) from the directory given by the `SALMU_RETAIN_REAL_DIR` environment variable.
 
 ## Setup
 
