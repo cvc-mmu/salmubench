@@ -48,6 +48,8 @@ methods/
 
 `unlearn_finetuning.py`, `unlearn_vlunlearn.py`, `unlearn_delete.py` and `unlearn_cliperase.py` use a retain set made of the `retain_synth` split and the official ~120K `retain_real` subset. The latter is read as webdataset shards (`.tar`) from the directory given by the `SALMU_RETAIN_REAL_DIR` environment variable.
 
+**Erratum (December 2026).** The results reported in the CVPR 2026 proceedings for Finetuning, Descent to Delete, VLUnlearn, DELETE and CLIPErase were produced from the wrong initial weights. Corrected results are in the [arXiv version (v2)](https://arxiv.org/abs/2603.26316v2) of the paper, and the scripts in `methods/` reproduce them.
+
 ## Setup
 
 Create the environment from the provided file:
